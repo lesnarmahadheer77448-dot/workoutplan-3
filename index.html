@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Workout Plan Notebook</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+/* ---------- Global Style ---------- */
+body {
+  font-family: "Segoe UI", sans-serif;
+  margin: 0;
+  background: #f7f9fc;
+  color: #111;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1.6rem;
+  color: #0b3b8f;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+h3 {
+  margin-top: 16px;
+  margin-bottom: 8px;
+  color: #0b3b8f;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 15px;
+}
+
+.tab-btn {
+  padding: 10px 16px;
+  background: #dfeaff;
+  border: 1px solid #b8cafd;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.tab-btn.active {
+  background: #1f4bf0;
+  color: white;
+}
+
+.tab-btn:hover {
+  background: #aac3ff;
+}
+
+/* Pages */
+.page {
+  display: none;
+  width: 95%;
+  max-width: 900px;
+  background: white;
+  padding: 18px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.page.active {
+  display: block;
+}
+
+/* ---------- Table ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 8px;
+}
+
+th, td {
+  border: 1px solid #d5d7df;
+  padding: 8px;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+th {
+  background: #1f3b8f;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  font-size: 0.75rem;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.checkbox {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+/* Notes textarea */
+textarea {
+  width: 100%;
+  height: 220px;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #b1b8c6;
+  margin-top: 15px;
+  font-size: 1rem;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Tabrez sir-weekly-🏋️ Workout Plan </h1>
+
+<div class="tabs">
+  <button class="tab-btn active" onclick="switchTab(0)">Monday</button>
+  <button class="tab-btn" onclick="switchTab(1)">Tuesday</button>
+  <button class="tab-btn" onclick="switchTab(2)">Wednesday</button>
+  <button class="tab-btn" onclick="switchTab(3)">Thursday</button>
+  <button class="tab-btn" onclick="switchTab(4)">Friday</button>
+  <button class="tab-btn" onclick="switchTab(5)">Saturday</button>
+  <button class="tab-btn" onclick="switchTab(6)">Notes</button>
+</div>
+
+<!-- =================== MONDAY =================== -->
+<div class="page active">
+  <h2>1. MONDAY – [BACK] [BICEPS] [FOREARM]</h2>
+
+  <p><strong>WARMUPS FOR EACH MUSCLE</strong><br>
+    CHEST DAY- pushups 10 reps and pec fly 10 reps(5kg)<br>
+    Shoulder day- shoulder press 10 rep (2.5kg) and lateral rises 5 reps (2.5kg)<br>
+    Back – pull ups 5 reps
+  </p>
+
+  <h3>BACK</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Lat pulldown</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/hnSqbBk15tw?si=N-Wq7KIdJ8vo1QsH" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Barbell row</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/Nqh7q3zDCoQ?si=1BNxWmDZFRI3mJso" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>lat focused row</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/qD1WZ5pSuvk?si=7yL6dFiIMvSf05WG" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>hyper extension or dead lift(dumbell)</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/8rXdAAwm8Rs?si=lFbzuHu0XZg4Fd2J" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>BICEPS</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Bicep curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/MKWBV29S6c0?si=kr_rzQrHTXXMJkRK" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>incline dumbell curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/KVIz95nqdyE?si=ofzFnEU7KAl1KCWX" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>hammer curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/vm0zV_WQerE?si=zu-Zy77vqWcGOcHc" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>FOREARM</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>wrist curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/IG8dV1Ii1nY?si=7W1kNl63Bvm07zs8" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>reverse wrist curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/NcDp9dkWr7g?si=2f988-1Kzi0GFMgP" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <p><strong>CARDIO</strong></p>
+</div>
+
+<!-- =================== TUESDAY =================== -->
+<div class="page">
+  <h2>2. TUESDAY – [CHEST] [TRICEPS] [ABS]</h2>
+
+  <h3>CHEST</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>BENCH PRESS</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/_FkbD0FhgVE?si=nuUmcspkgGPzqoCw" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>INCLINE PRESS</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/ou6s32mJgjU?si=UZSDsGu3i2uN7pna" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>HIGH TO LOW CABLE PRESS</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/y4RJDSOBEl8?si=HPNKtG90YWZR3dOm" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>PEC FLY</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/NEXwXAJ3D2A?si=YLqF5LBjTzsWdwdE" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>TRICEPS</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Cable pushdown ×4</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/Rc7-euA8FDI?si=s4tyqiDxPksBbRHw" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>skull crushers ×4</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/K3mFeNz4e3w?si=r8Zud3xNKFQOoDeO" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>ABS</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Hanging leg rises or leg rises</td>
+      <td></td>
+      <td>
+        <a href="https://youtube.com/shorts/m0x7J09VwwE?si=efJKNTvwpwOp6hLR" target="_blank">▶1</a> |
+        <a href="https://youtube.com/shorts/5uB0KaoCF9w?si=EmwdDCzQskmluvtg" target="_blank">▶2</a>
+      </td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>plank</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/v25dawSzRTM?si=dfKuPwmbKi1i2Swj" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <p><strong>CARDIO</strong></p>
+</div>
+
+<!-- =================== WEDNESDAY =================== -->
+<div class="page">
+  <h2>3. WEDNSESDAY – [SHOULDER] [LEG]</h2>
+
+  <h3>SHOULDER</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Shoulder press</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/k6tzKisR3NY?si=d9nTPJI2THeT6NRX" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Lateral rise</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/JIhbYYA1Q90?si=sClcvT7TlXPuiPBO" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Dumbell shrugs</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/rFsSeClGnNA?si=OkIRvZ9b5Ph8nk_J" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Reverse PEC</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/TxoDSfcObdU?si=JWLUQ2vpdPsSK08l" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>LEG</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>squat</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/MLoZuAkIyZI?si=8JhKWP-JUxGnFPW0" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>leg press</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/nDh_BlnLCGc?si=FyBNqqYb5OCAl6CK" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>LEG EXTENSION</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/d3d2yz7V26c?si=R79eIipYMuOYySBJ" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>calves rises</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/haHcBAd637E?si=B8gko4VS3bXICmIE" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <p><strong>CARDIO</strong></p>
+</div>
+
+<!-- =================== THURSDAY =================== -->
+<div class="page">
+  <h2>4. THURSDAY – [BACK] [BICEPS] [FOREARM]</h2>
+
+  <h3>BACK</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>pull ups</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/9rckBLbVe8c?si=SGxVux5eK7CUxbjv" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>barbell row</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/Nqh7q3zDCoQ?si=ICkV2md-U8oiJ8pm" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>lat focused row</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/qD1WZ5pSuvk?si=oJYkUVa42auJAafc" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>wide grip seated row</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/Dg2_1kCcNAc?si=sARKo2R0l1y_P86v" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>BICEPS</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Preacher curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/P13VQDU1q9c?si=UGIZDhn6Al8iR3fV" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>incline dumbell curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/fXFN8_1Bh6k?si=fqndVPOwt0WJE3oM" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>preacher hammer curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/oHbSWPo3swM?si=cd-Bww4DV-y5_h-k" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>FOREARM</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>reverse grip bi curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/sNxcFNo_6ug?si=-J_AytTGfSnk36No" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>wrist curl</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/zUDfwrm1DV8?si=iErKnnJxYgLWXg9J" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <p><strong>CARDIO</strong></p>
+</div>
+
+<!-- =================== FRIDAY =================== -->
+<div class="page">
+  <h2>5. FRIDAY – [CHEST] [TRICEPS] [ABS]</h2>
+
+  <h3>CHEST</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Incline dmb press</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/iorF2UVh4T0?si=ThUvKljmKduqI2Ew" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>incline flyes</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/_SgDx3GADns?si=zEFSqfsRs-FskSrr" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>decline press</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/spVlF_97c7w?si=s_jpTkefLAZ434Jq" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>high to low cable fly</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/CYviQI1Mnwg?si=UKZ503k8OfZIYWcb" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>TRICEPS</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>cable push down</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/1FjkhpZsaxc?si=f7EfMIfcgA3lFrGc" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>skull crushers</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/K3mFeNz4e3w?si=cvH5d_fy72VIad6X" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>dips</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/4ua3MzaU0QU?si=Avp1-hxvn85ZXX2e" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>ABS</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Crunches</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/eeJ_CYqSoT4?si=9qtM-GkOXwzwWiwI" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>plank</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/v25dawSzRTM?si=3ug9D0ZUmVCZTP30" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <p><strong>CARDIO</strong></p>
+</div>
+
+<!-- =================== SATURDAY =================== -->
+<div class="page">
+  <h2>6. SATURDAY – [SHOULDER] [LEG]</h2>
+
+  <h3>SHOULDER</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Shoulder press</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/k6tzKisR3NY?si=Mv6lajOmL22S6IIT" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>cable lateral rise</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/lMJUXEvcMkQ?si=sDwm9OtEKyL4R-MY" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>reverse pec</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/R4a1hpzYOIc?si=VToSZ2AeK-0rZAJL" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>barbell shrugs</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/rFsSeClGnNA?si=x4p5Eshak0SfQ7pL" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <h3>LEG</h3>
+  <table>
+    <tr>
+      <th>Done</th><th>Exercise</th><th>Sets/Reps</th><th>Video</th><th>RPE</th><th>Notes</th>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>Forward lunges</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/1mHlkUC5rGY?si=xApr3o15_EVtTR20" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>hamstring</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/lGNeJsdqJwg?si=5zPzjCjPhvrk2Cn8" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>leg extension</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/iQ92TuvBqRo?si=5pmp7WPrrV5d2FVN" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+    <tr>
+      <td><input type="checkbox" class="checkbox"></td>
+      <td>calves</td>
+      <td></td>
+      <td><a href="https://youtube.com/shorts/haHcBAd637E?si=QNtNcg4bxVFOQHSp" target="_blank">▶</a></td>
+      <td></td><td></td>
+    </tr>
+  </table>
+
+  <p><strong>CARDIO</strong></p>
+</div>
+
+<!-- =================== NOTES =================== -->
+<div class="page">
+  <h2>📝 Weekly Review / Notes</h2>
+  <textarea placeholder="Progress notes, PRs, soreness, form cues, diet, sleep, etc..."></textarea>
+</div>
+
+<script>
+function switchTab(index){
+  const pages = document.querySelectorAll(".page");
+  const buttons = document.querySelectorAll(".tab-btn");
+  pages.forEach((p,i)=>p.classList.toggle("active", i===index));
+  buttons.forEach((b,i)=>b.classList.toggle("active", i===index));
+}
+</script>
+
+</body>
+</html>
